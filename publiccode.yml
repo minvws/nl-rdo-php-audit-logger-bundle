@@ -1,0 +1,54 @@
+publiccodeYmlVersion: "0.8"
+name: Audit Logger for Symfony
+url: https://github.com/minvws/nl-rdo-php-audit-logger-bundle
+softwareType: library
+developmentStatus: stable
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+platforms:
+  - web
+
+categories:
+  - it-security
+  - compliance-management
+
+description:
+  en:
+    localisedName: Audit Logger for Symfony
+    shortDescription: >-
+      Symfony bundle that integrates the minvws/audit-logger package for audit
+      logging.
+    longDescription: |
+      Audit Logger for Symfony extends the minvws/audit-logger package and
+      provides a generic audit logging service for Symfony applications. It
+      allows you to easily log events to the database, a file, a PSR-3 logger or
+      RabbitMQ.
+
+      Each logging destination can be enabled separately and configured to
+      encrypt the log data and to include or exclude personally identifiable
+      information (PII). The audit logger is available as a service that can be
+      injected into your application.
+    features:
+      - Symfony bundle configuration for the audit logger
+      - Logging to the database with Doctrine
+      - Logging to a file
+      - Logging through the PSR-3 logger service
+      - Publishing log events to RabbitMQ
+      - Per-destination encryption and PII settings
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
